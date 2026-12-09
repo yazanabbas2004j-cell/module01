@@ -1,0 +1,16 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Confirm the final order quantity (1,500 or 1,800 units) with Bazar Betelgeuse. | You (Project Manager) / Helena Brandt | Within 6 days (before transport booking is lost) |
+| Confirm the order for 300 additional globes with Santraginus Glass, if proceeding with 1,800 units. | You (Project Manager) / Thomas Petit | As soon as possible |
+| Decide with the client whether the additional 300 lamps can be delivered separately, one week after launch. | You (Project Manager) / Helena Brandt | Before confirming the final quantity |
+| Send the matt brass 3D renders to Bazar Betelgeuse. | Sofia Reyes | Within 5 days |
+| Complete the 3 matt brass prototypes. | Thomas Petit | In 10 days |
+| Deliver the 1,500 glass globes to the Light City site. | Kofi Mensah / Santraginus Glass | In 23 days |
+| Confirm the packaging files deadline and whether Helena must approve them before printing. | You (Project Manager) / Helena Brandt | As soon as possible |
+| Update the AUBE packaging with the new Bazar Betelgeuse logo and brand guidelines. | Sofia Reyes | Before printing; new logo launches in 12 days |
+| Obtain Helena's approval of the packaging before printing, if required. | You (Project Manager) / Helena Brandt | Before printing |
+| Complete assembly of the lamps. | Thomas Petit / Production team | 2 weeks after globe delivery |
+| Arrange transport of finished lamps to Bazar Betelgeuse warehouses. | Aiko Nguyen / Logistics | 3 days after assembly |
+| Prepare the AUBE status update covering progress, risks and recommendations. | You (Project Manager) | Before the management committee in 3 days at 9:00 |
+| Schedule a call with Helena Brandt to address her concerns and confirm quantities. | You (Project Manager) | Within the next few days |
+| Launch the AUBE range in Bazar Betelgeuse's 35 shops. | Lumio / Project team | In 45 days |
